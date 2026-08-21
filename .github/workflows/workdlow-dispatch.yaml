@@ -24,14 +24,14 @@ jobs:
     steps:
       - run: echo "Deploying to ${{ inputs.environment }}"
 
-jobs1:
-  deploy:
+
+  deploy1:
     runs-on: ubuntu-latest
     steps:
       - run: echo "Deploying to ${{ inputs.environment }}"
 
-jobs2:
-  deploy:
+
+  deploy2:
     runs-on: ubuntu-latest
     steps:
       - run: echo "Deploying to ${{ inputs.environment }}"
