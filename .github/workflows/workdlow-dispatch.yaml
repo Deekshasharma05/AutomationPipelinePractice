@@ -18,7 +18,19 @@ on:
         type: string
 
 
-jobs:
+jobs1:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Deploying to ${{ inputs.environment }}"
+
+jobs2:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Deploying to ${{ inputs.environment }}"
+
+jobs3:
   deploy:
     runs-on: ubuntu-latest
     steps:
